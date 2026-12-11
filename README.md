@@ -17,6 +17,7 @@ python pokerbot.py                     # gegen den Bot spielen
 python pokerbot.py --zeigen            # Bot erklärt seine Entscheidungen
 python pokerbot.py sim --haende 2000   # Bot gegen verschiedene Testgegner
 python kuhn_cfr.py                     # CFR-Demo (Algorithmus von Libratus/Pluribus) an Kuhn Poker
+python slumbot_match.py --haende 500   # gegen Slumbot (ACPC-Sieger 2018) über dessen öffentliche API
 ```
 
 Eingaben im Spiel: `c` Call/Check, `f` Fold, `r 12` Raise auf 12, `a` All-in, `q` beenden.
@@ -27,3 +28,4 @@ Eingaben im Spiel: `c` Call/Check, `f` Fold, `r 12` Raise auf 12, `a` All-in, `q
 |---|---|
 | `pokerbot.py` | Bot, Handbewertung, Spieltisch, Testgegner |
 | `kuhn_cfr.py` | Counterfactual Regret Minimization an Kuhn Poker |
+| `slumbot_match.py` | Spielt PokerBot gegen Slumbot (200 BB, Blinds 50/100) und misst BB/100 |
